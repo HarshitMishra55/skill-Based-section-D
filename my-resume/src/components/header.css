@@ -1,0 +1,10 @@
+.abc{
+    color: aqua;
+    text-align: center;
+    background-color: black;
+}
+.abc:hover{
+    color: blueviolet;
+    margin-left: 150px;
+    margin-right: 150px;
+}
