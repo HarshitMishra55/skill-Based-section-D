@@ -7,3 +7,7 @@
     border-radius: 20px;
     background-color: red;
 }
+.abcd:hover{
+    color: white;
+    background-color: blue;
+}
